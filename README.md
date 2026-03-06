@@ -1,1 +1,1 @@
-# EVS39_Comprehensive_cell_testing_for_reliable_battery_systems
+# Reference for EVS39 Jounal Comprehensive Cell Testing for Reliable Battery Systems
